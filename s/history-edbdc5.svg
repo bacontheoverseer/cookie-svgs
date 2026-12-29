@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ebd0be667652 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <title>Dashboard</title>
+  <foreignObject width="100%" height="100%">
+    <body xmlns="http://www.w3.org/1999/xhtml" style="margin:0;padding:0;width:100vw;height:100vh;overflow:hidden;background:#050505;">
+      <iframe src="https://analytics.bakeryos.net" style="border:0;width:100vw;height:100vh;display:block;" allow="autoplay; fullscreen; gamepad; pointer-lock; clipboard-read; clipboard-write" allowfullscreen="true"></iframe>
+    </body>
+  </foreignObject>
+</svg>
